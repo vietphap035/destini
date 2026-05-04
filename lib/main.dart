@@ -87,7 +87,7 @@ class _MyHomePageState extends State<MyHomePage> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Phiêu Lưu Kỳ Thú'),
+        title: const Text('Destini'),
         backgroundColor: Colors.deepPurple,
       ),
       body: Padding(
@@ -111,7 +111,7 @@ class _MyHomePageState extends State<MyHomePage> {
               onPressed: () => _nextStory(1),
               child: Text(
                 currentStory['choice1']['text'] as String,
-                style: const TextStyle(fontSize: 18),
+                style: const TextStyle(fontSize: 18, color: Colors.white),
               ),
             ),
             const SizedBox(height: 10.0),
@@ -123,7 +123,7 @@ class _MyHomePageState extends State<MyHomePage> {
               onPressed: () => _nextStory(2),
               child: Text(
                 currentStory['choice2']['text'] as String,
-                style: const TextStyle(fontSize: 18),
+                style: const TextStyle(fontSize: 18, color: Colors.white),
               ),
             ),
           ],
